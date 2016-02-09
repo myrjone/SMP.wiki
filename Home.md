@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-1. [Downloading the project](##Downloading the project)
+1. [Downloading the project](#download)
 2. [Running the application](##Running the application)
 3. [Importing data](##Importing data)
 4. [Setting the constraints](##Setting the constraints)
@@ -13,7 +13,7 @@
 9. [Additional features](##Additional features)
 10. [FAQ](##FAQ)
 
-## Downloading the project
+## <a name="download"></a>Downloading the project
 
 Navigate to the SMP homepage and click the code section. Above the source files you should see a navigation bar with a 'releases' label. Click on this and you will be taken to the [releases](https://github.com/myrjone/SMP/releases) page. Under Downloads, click the SMP_1.0.0.zip file to download the .zip file. Unzip to create the dist directory containing the SMP.jar file.
 
