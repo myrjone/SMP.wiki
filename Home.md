@@ -12,8 +12,7 @@
 7. [Exporting the results](#exporting)
 8. [Email](#emailing)
 9. [Excel Workbooks](#worksheets)
-10. [Additional features](#additional)
-11. [FAQ](#faq)
+9. [Additional Notes](#additional)
 
 ## <a name="download"></a>Downloading the project
 
@@ -131,20 +130,16 @@ To email an individual TA, scroll to their name in the main application content 
 
 ## <a name="worksheets"></a>Excel workbooks
 
-Navigate to the SMP homepage and click the code section. Above the source files you should see a navigation bar with a 'releases' label. Click on this and you will be taken to the [releases](https://github.com/myrjone/SMP/releases) page. Under Downloads, click the spreadsheets.zip file to download the .zip file. Unzip to create the spreadsheets directory containing both spreadsheets.
-
 ####taSpreadsheet.xlsx
 
-This is the spreadsheet intended to be sent to the TAs themselves. The TA will enter their information and will send it back (as an xlsx file). All TA-received xlsx files will need to be contained within their own directory.
+This is the spreadsheet intended to be sent to the TAs themselves. The TA will enter their information and will send it back (as an xlsx file). All TA-received xlsx files will need to be contained within their own directory (and obviously named differently).
 
 The TA will need to enter their first name, last name, and eid (marked by a green cell in the worksheet). They will then mark the times they are available by selecting the appropriate value for *each* day/time. The TA will then save this and return to the sender.
 
-In the event that different time ranges need to be used, change the Time headers as needed, following the format that is already in place. For example, to use one hour increments, Cell B12 would read 0800 - 0900, and Cell C12 would read (8am - 9am). If additional columns are created, then copy the cells containing the drop-downs to the new column. **ONLY CHANGE THE TIME RANGES AND ADD/REMOVE DROP-DOWN COLUMNS**. Changing the location of other cells/labels will likely prevent the taSpreadSheetMacro.xlsm from working properly.
+This template should not be changed - the application may not be able to read the new content. If you do experiment with the template, however, try only to change the time ranges (keeping the same formatting, and not introducing any new rows). Again, changes to the template may cause the application to function improperly.
 
 ####taSpreadsheetMacro.xlsm
 
-Once all of the taSpreadsheet.xlsx files have been received and placed in their own directory (note that they can be renamed), you are free to open taSpreadsheetMacro.xlsm. A form should popup automatically - if it does not, you may need to mark the file as secure, close, and re-open it. Once running, click on the first button, which prompts for the location of the directory containing all of the taSpreadsheet.xlsx files. Then, click the second button to specify the output directory - it is highly recommended that you use the dist/data/tarostering/import/taFiles directory available after unzipping SMP.zip. Once both locations have been specified, click the convert button. You will be notified of how many files were successfully converted. The output folder specified will now contain the convert .csv files (the specified eid will be the filename).
+Once all of the taSpreadsheet.xlsx files have been received and placed in their own directory, you can open taSpreadsheetMacro.xlsm. A form should popup automatically - if it does not, you may need to mark the file as secure, close, and re-open it.
 
-## <a name="additional"></a>Additional features
-
-## <a name="faq"></a>FAQ
+Once running, specify the input directory (the location of all the ta .xlsx files), the output directory (where all the .csv files will be placed), and click convert. You will be notified of how many successful conversions occured, and the converted files will be located in the output directory. These output files can now be imported by the application itself.
