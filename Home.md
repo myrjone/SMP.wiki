@@ -12,7 +12,6 @@
 7. [Exporting the results](#exporting)
 8. [Email](#emailing)
 9. [Excel Workbooks](#worksheets)
-9. [Additional Notes](#additional)
 
 ## <a name="download"></a>Downloading the project
 
@@ -32,7 +31,7 @@ Once you have launched SMP.jar, wait until the application home page opens (this
 
 ![Initial View](https://github.com/myrjone/SMP/wiki/images/initial_open.png)
 
-## <a name="Importing"></a>Importing data
+## <a name="importing"></a>Importing data
 
 #### Import new data
 
@@ -110,7 +109,7 @@ Once the schedule has been solved, click the Export as... button on the top tool
 
 ![Export](https://github.com/myrjone/SMP/wiki/images/export.png)
 
-## <a name="email"></a>Email
+## <a name="emailing"></a>Email
 
 ####Email All
 
